@@ -115,28 +115,28 @@ Web-based analytics platform that analyzes first-time contributor experiences to
 
 **Tech Used**
 
--Python
--Pandas
--NumPy
--SciPy
--Matplotlib
--Seaborn
--Streamlit
--Git
--GitHub
+- Python
+- Pandas
+- NumPy
+- SciPy
+- Matplotlib
+- Seaborn
+- Streamlit
+- Git
+- GitHub
 
 **Highlights**
 
--Dataset validation & ingestion
--Data cleaning & preprocessing
--Missing value handling
--Data type standardization
--Duplicate detection & removal
--Date & time transformation
--Multi-source data merging
--Statistical & correlation analysis
--GroupBy & segment analysis
--Time-series & rolling metrics
+- Dataset validation & ingestion
+- Data cleaning & preprocessing
+- Missing value handling
+- Data type standardization
+- Duplicate detection & removal
+- Date & time transformation
+- Multi-source data merging
+- Statistical & correlation analysis
+- GroupBy & segment analysis
+- Time-series & rolling metrics
 
 ---
 
