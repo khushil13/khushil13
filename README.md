@@ -109,6 +109,37 @@ Backend service that fetches and processes climate data using modern development
 
 ---
 
+## 📊 Open Source Pulse
+
+Web-based analytics platform that analyzes first-time contributor experiences to identify onboarding issues affecting contributor retention.
+
+**Tech Used**
+
+-Python
+-Pandas
+-NumPy
+-SciPy
+-Matplotlib
+-Seaborn
+-Streamlit
+-Git
+-GitHub
+
+**Highlights**
+
+-Dataset validation & ingestion
+-Data cleaning & preprocessing
+-Missing value handling
+-Data type standardization
+-Duplicate detection & removal
+-Date & time transformation
+-Multi-source data merging
+-Statistical & correlation analysis
+-GroupBy & segment analysis
+-Time-series & rolling metrics
+
+---
+
 ## 🎨 UI/UX Design
 
 I also enjoy designing clean and intuitive interfaces.
