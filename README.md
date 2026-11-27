@@ -140,6 +140,30 @@ Web-based analytics platform that analyzes first-time contributor experiences to
 
 ---
 
+## 🏥 FieldSureAI
+
+AI-powered public health guidance retrieval system that helps field workers find the latest outbreak guidelines, vaccination protocols, and health advisories using semantic search.
+
+**Tech Used**
+
+- Python
+- Gemini Embedding API
+- ChromaDB
+- Cosine Similarity
+- Pytest
+
+**Highlights**
+
+- Document embedding generation using Gemini API
+- Vector storage and indexing using ChromaDB
+- Semantic similarity search
+- Metadata filtering and Top-K retrieval
+- Retrieval relevance tuning
+- Embedding quality checks and testing
+- Retrieval evaluation using recall and relevance testing
+
+---
+
 ## 🎨 UI/UX Design
 
 I also enjoy designing clean and intuitive interfaces.
